@@ -1,0 +1,914 @@
+/* Global Styles */
+
+:root {
+  --main-bg-color: #cbfe1c;
+  --primary-color: #cbfe1c;
+  --main-text-color: #cbfe1c;
+}
+
+.bg_color {
+  background-color: var(--main-bg-color);
+}
+
+.primary_color,
+.text_color {
+  color: var(--primary-color);
+}
+
+* {
+  font-family: "Chakra Petch", sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Days One", sans-serif;
+}
+
+::selection {
+  color: black;
+  background-color: var(--main-bg-color);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #0b0e13;
+  overflow-x: hidden;
+}
+
+a,
+span,
+label {
+  display: inline-block;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+/* ============================================================
+============================================================
+============================================================ */
+
+/* Section 0 navbar */
+
+/* Section Start */
+
+.navbar {
+  background-color: #0b0e13;
+}
+
+/* .navbar ul .contact_us {
+  border-bottom: 1px solid #212529;
+} */
+
+/* .navbar .top .left .logoicon svg {
+  fill: #cbfe1c;
+  height: 18px;
+  margin-right: 1rem;
+} */
+
+.navbar {
+  z-index: 200;
+}
+
+.navbar .navbar-brand {
+  color: var(--primary-color);
+}
+
+.navbar-nav .nav-link {
+  color: white;
+  transition: all 0.2s ease;
+}
+
+.navbar-nav .nav-link:hover {
+  color: var(--primary-color);
+}
+
+.navbar-nav .nav-link.active {
+  color: var(--primary-color);
+}
+
+/* .navbar .left_top {
+  border-top: 1px solid #212529;
+  padding-top: 2rem;
+} */
+
+.navbar .left_top i {
+  color: white;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.navbar .left_top i:hover {
+  color: var(--primary-color);
+}
+
+.navbar .right_bottom button {
+  background-color: var(--main-bg-color);
+  /* transition: all 0.2s ease-in-out; */
+  overflow: hidden;
+  position: relative;
+  border: hidden;
+}
+
+.navbar .right_bottom button:hover {
+  background-color: #a4ce1a;
+}
+
+.navbar .right_bottom button::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -75%;
+  width: 50%;
+  height: 100%;
+  background-image: linear-gradient(
+    45deg,
+    rgba(255, 255, 255, 0.555),
+    rgba(255, 255, 255, 0.8),
+    rgba(255, 255, 255, 0.555)
+  );
+  transition: all 0.5s ease;
+}
+
+.navbar .right_bottom button:hover::after {
+  left: 125%;
+}
+
+/* .navbar ul.border {
+  fill: #1e2939;
+} */
+
+/* .navbar ul {
+  border-bottom: #1e2939 solid 1px
+} */
+
+/* Section End */
+
+/* ============================================================
+============================================================
+============================================================ */
+
+/* Section 1 hero */
+
+/* Section Start */
+
+.hero {
+  background-image:
+    linear-gradient(rgb(0, 0, 0, 0.85)), url(../images/hero-bg.jpg);
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+/* .hero .container .left h1 {
+  font-size: 3.75rem;
+} */
+
+.hero .container .left h1 span {
+  color: var(--main-text-color);
+  font-family: "Days One", sans-serif;
+}
+
+.hero .container .left .btn1 {
+  background-color: var(--main-bg-color);
+  overflow: hidden;
+  position: relative;
+  border: hidden;
+}
+
+.hero .container .left .btn1:hover {
+  background-color: #a4ce1a;
+}
+
+.hero .container .left .btn1::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -75%;
+  width: 50%;
+  height: 100%;
+  background-image: linear-gradient(
+    45deg,
+    rgba(255, 255, 255, 0.555),
+    rgba(255, 255, 255, 0.8),
+    rgba(255, 255, 255, 0.555)
+  );
+  transition: all 0.5s ease;
+}
+
+.hero .container .left .btn1:hover::after {
+  left: 125%;
+}
+
+.hero .container .left .btn2 {
+  background-color: transparent;
+  color: var(--primary-color);
+  border: 2px solid var(--primary-color);
+  overflow: hidden;
+  position: relative;
+}
+
+.hero .container .left .btn2::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -75%;
+  width: 50%;
+  height: 100%;
+  background-image: linear-gradient(
+    45deg,
+    rgba(255, 255, 255, 0.555),
+    rgba(255, 255, 255, 0.8),
+    rgba(255, 255, 255, 0.555)
+  );
+  transition: all 0.5s ease;
+}
+
+.hero .container .left .btn2:hover::after {
+  left: 125%;
+}
+
+.hero .container .left .btn2:hover {
+  background-color: var(--main-bg-color);
+  color: black;
+}
+
+.hero .container .right .hero_image {
+  /* width: 568px;
+  height: 384px; */
+  /* width: 100%;
+  height: 70%; */
+  border: 4px solid #08e073;
+  /* overflow: hidden; */
+}
+
+/* .hero .container .active_players .image svg {
+  fill: #cbfe1c;
+  width: 20px;
+} */
+
+.hero .container .active_players .txt1 {
+  font-size: 0.75rem;
+}
+
+.hero .container .active_players .txt2 {
+  font-size: 1.25rem;
+}
+
+.hero .container .right .active_players {
+  background-color: #0b0e13;
+  /* bottom: -15px;
+  left: -15px; */
+}
+
+/* Section End */
+
+/* ============================================================
+============================================================
+============================================================ */
+
+/* Section 2 Latest Games */
+
+/* Section Start */
+
+.latest_games .container .latest_games_title p {
+  color: #cbfe1c;
+  font-size: 1rem;
+  letter-spacing: 0.2rem;
+  position: relative;
+}
+
+.latest_games .container .latest_games_title p::after {
+  position: absolute;
+  content: "";
+  width: 3rem;
+  height: 0.1rem;
+  /* background-color: #cbfe1c; */
+  top: 50%;
+  left: 110%;
+  background-image: linear-gradient(-90deg, transparent, #cbfe1c);
+}
+
+.latest_games .container .latest_games_title p::before {
+  position: absolute;
+  content: "";
+  width: 3rem;
+  height: 0.1rem;
+  /* background-color: #cbfe1c; */
+  top: 50%;
+  right: 110%;
+  background-image: linear-gradient(-90deg, #cbfe1c, transparent);
+}
+
+.latest_games .container .latest_games_title h2 {
+  font-size: 3rem;
+}
+
+.latest_games_title {
+  margin-bottom: 4rem;
+}
+
+.latest_games .container button {
+  border: 2px solid #99a1af;
+  border-radius: 100px;
+  position: static;
+  transition: all 0.2s ease;
+}
+
+.latest_games .container button:hover {
+  border: 2px solid var(--primary-color);
+  border-radius: 100px;
+  position: static;
+}
+
+.latest_games .container button:hover .fa-arrow-left {
+  color: var(--primary-color);
+}
+
+.latest_games .container button:hover .fa-arrow-right {
+  color: var(--primary-color);
+}
+
+.latest_games .container .view {
+  background-color: #0b0e13;
+  border-color: var(--primary-color);
+  transition: all 0.2s ease;
+}
+
+.latest_games .container .view:hover {
+  background-color: var(--main-bg-color);
+  color: black;
+}
+
+.latest_games .container .carousel-item .row .image {
+  cursor: pointer;
+}
+
+.latest_games .container .carousel-item .row .image img {
+  transition: all 0.8s ease;
+}
+
+.latest_games .container .carousel-item .row .image:hover img {
+  transform: scale(1.1);
+}
+
+.latest_games .container .carousel-item .row .content .top .item {
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 5px 10px;
+  font-size: x-small;
+}
+
+.latest_games .container .carousel-item .row .content .color {
+  background-image: linear-gradient(#c9fe1c00, #cbfe1c);
+  opacity: 0.5;
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: 0;
+  bottom: 0;
+  transform: translateY(100%);
+  transition: all 0.5s ease;
+}
+
+.latest_games .container .carousel-item .row .content:hover .color {
+  transform: translateY(0);
+}
+
+.latest_games .container .carousel-item .row .image:hover {
+  border: 3px solid #cbfe1c;
+}
+
+.latest_games .container .carousel-item .row .image .top {
+  /* top: 0;
+  right: 0;
+  left: 0;
+  bottom: 0; */
+  transform: translateY(-200px);
+  transition: all 0.4s ease;
+}
+
+.latest_games .container .carousel-item .row .image:hover .top {
+  transform: translateY(0);
+}
+
+.latest_games .container .carousel-item .row .image .bottom {
+  /* top: 0;
+  right: 0;
+  left: 0;
+  bottom: 0; */
+  transform: translateY(400px);
+  transition: all 0.4s ease;
+}
+
+.latest_games .container .carousel-item .row .image:hover .bottom {
+  transform: translateY(240px);
+}
+
+/* .latest_games .container .carousel-item .row .image .color {
+  position: absolute;
+  top: 100%;
+  right: 0;
+} */
+
+/* Section End */
+
+/* ============================================================
+============================================================
+============================================================ */
+
+/* Section 3 what_we_do */
+
+/* Section Start */
+
+.what_we_do .container .what_we_do_title .top_p {
+  color: #cbfe1c;
+  font-size: 1rem;
+  letter-spacing: 0.2rem;
+  position: relative;
+}
+
+.what_we_do .container .what_we_do_title .top_p::after {
+  position: absolute;
+  content: "";
+  width: 3rem;
+  height: 0.1rem;
+  /* background-color: #cbfe1c; */
+  top: 50%;
+  left: 110%;
+  background-image: linear-gradient(-90deg, transparent, #cbfe1c);
+}
+
+.what_we_do .container .what_we_do_title .top_p::before {
+  position: absolute;
+  content: "";
+  width: 3rem;
+  height: 0.1rem;
+  /* background-color: #cbfe1c; */
+  top: 50%;
+  right: 110%;
+  background-image: linear-gradient(-90deg, #cbfe1c, transparent);
+}
+
+.what_we_do .container .what_we_do_title h2 {
+  font-size: 3rem;
+}
+
+.what_we_do .container .what_we_do_title .bottom_p {
+  font-size: 3rem;
+}
+
+.what_we_do .container .what_we_do_title .bottom_p span {
+  color: var(--main-text-color);
+}
+
+.what_we_do {
+  margin-bottom: 4rem;
+}
+
+.what_we_do .container .row .card {
+  min-height: 250px;
+  min-width: 100%;
+  background-color: #1a1a1a;
+  border: 1px solid #212529;
+  padding: 1.5rem;
+  transition: all 0.2s ease;
+}
+
+.what_we_do .container .row .card:hover {
+  border: 1px solid var(--primary-color);
+}
+
+.what_we_do .container .row .card .triangle_left {
+  content: "";
+  top: -30px;
+  left: -30px;
+  transform: rotate(135deg);
+  transition: all 0.2s ease;
+  opacity: 0;
+}
+
+.what_we_do .container .row .card:hover .triangle_left {
+  top: 0;
+  left: 0;
+  opacity: 1;
+  font-size: 3rem;
+}
+
+.what_we_do .container .row .card .triangle_right {
+  content: "";
+  bottom: -30px;
+  right: -30px;
+  transform: rotate(-45deg);
+  transition: all 0.2s ease;
+  opacity: 0;
+  font-size: 3rem;
+}
+
+.what_we_do .container .row .card:hover .triangle_right {
+  bottom: 0;
+  right: 0;
+  opacity: 1;
+}
+
+.what_we_do .container .row .card_img img {
+  min-height: 250px;
+  min-width: 100%;
+  background-color: #1a1a1a;
+  border: 1px solid #212529;
+}
+
+.what_we_do .container .row .card .icon {
+  background-color: #1e2939;
+  width: 4rem;
+  height: 4rem;
+  transition: all 0.3 s ease;
+}
+
+.what_we_do .container .row .card:hover .icon {
+  background-color: var(--main-bg-color);
+  color: black;
+}
+
+.what_we_do .container {
+  position: relative;
+}
+
+.what_we_do .container::after {
+  position: absolute;
+  content: "";
+  width: 100%;
+  height: 0.2rem;
+  background-image: linear-gradient(90deg, black, #cbfe1c, black);
+  box-shadow: 0 0 10px #cbfe1c;
+  margin-top: 3rem;
+}
+
+/* Section End */
+
+/* ============================================================
+============================================================
+============================================================ */
+
+/* Section 4 Latest Games */
+
+/* Section Start */
+
+.sponsors .container {
+  background-image: radial-gradient(#cbfe1c 30%, #0b0e13 70%);
+  margin-top: 3rem;
+}
+
+.sponsors .container .top {
+  width: max-content;
+  animation-name: toplogos;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+}
+
+@keyframes toplogos {
+  0% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.sponsors .top {
+  animation-duration: 20s;
+}
+
+.sponsors .container .bottom {
+  width: max-content;
+  animation-name: bottomlogos;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+}
+
+@keyframes bottomlogos {
+  100% {
+    transform: translateX(0%);
+  }
+
+  0% {
+    transform: translateX(-50%);
+  }
+}
+.sponsors .bottom {
+  animation-duration: 20s;
+}
+
+.sponsors .container .logos::before {
+  content: "";
+  background-image: linear-gradient(90deg, #0b0e13, transparent, #0b0e13);
+  position: absolute;
+  inset: 0;
+  z-index: 100;
+  /* min-width: 100%; */
+}
+
+/* Section End */
+
+/* ============================================================
+============================================================
+============================================================ */
+
+/* Section 5 Latest Games */
+
+/* Section Start */
+
+.our_team .container .our_team_title .top_p {
+  color: #cbfe1c;
+  font-size: 1rem;
+  letter-spacing: 0.2rem;
+  position: relative;
+}
+
+.our_team .container .our_team_title .top_p::after {
+  position: absolute;
+  content: "";
+  width: 3rem;
+  height: 0.1rem;
+  /* background-color: #cbfe1c; */
+  top: 50%;
+  left: 110%;
+  background-image: linear-gradient(-90deg, transparent, #cbfe1c);
+}
+
+.our_team .container .our_team_title .top_p::before {
+  position: absolute;
+  content: "";
+  width: 3rem;
+  height: 0.1rem;
+  /* background-color: #cbfe1c; */
+  top: 50%;
+  right: 110%;
+  background-image: linear-gradient(-90deg, #cbfe1c, transparent);
+}
+
+.our_team .container .our_team_title h2 {
+  font-size: 3rem;
+}
+
+.our_team .container .our_team_title .bottom_p p {
+  color: #99a1af;
+}
+
+.our_team {
+  margin-bottom: 4rem;
+}
+
+/* .our_team .container .row .card img {
+  min-height: 250px;
+  min-width: 100%;
+} */
+
+/* .our_team .container .row .item {
+  min-height: 250px;
+  min-width: 100%;
+} */
+
+.our_team .container .row .content .left h3 {
+  font-size: 1.25rem;
+}
+
+.our_team .container .row .content .left .info {
+  font-size: 0.875rem;
+}
+
+.our_team .container .row .content .left .details {
+  font-size: 0.75rem;
+}
+
+.our_team .container .row .content .right P {
+  font-size: 1.125rem;
+
+  transform: rotate(90deg);
+}
+
+.our_team .container .row .content {
+  left: 35px;
+  bottom: 20px;
+  z-index: 50;
+}
+
+.our_team .container .row .item .image::before {
+  content: "";
+  background-image: linear-gradient(transparent, rgba(0, 0, 0, 1));
+  bottom: 0;
+  left: 0;
+  right: 0;
+  top: 50%;
+  position: absolute;
+}
+
+.our_team .container .row .item::after {
+  content: "";
+  /* background-image: linear-gradient(rgba(0, 0, 0)); */
+  background-color: black;
+  inset: 0;
+  mix-blend-mode: saturation;
+  transition: all 0.8s ease-in-out;
+  position: absolute;
+}
+
+.our_team .container .row .item:hover:after {
+  bottom: 200%;
+}
+
+/* Section End */
+
+
+/* ============================================================
+============================================================
+============================================================ */
+
+/* Section 6 Latest Games */
+
+/* Section Start */
+
+.contact_us .container .contact_us_title .top_p {
+  color: #cbfe1c;
+  font-size: 1rem;
+  letter-spacing: 0.2rem;
+  position: relative;
+}
+
+.contact_us .container .contact_us_title .top_p::after {
+  position: absolute;
+  content: "";
+  width: 3rem;
+  height: 0.1rem;
+  /* background-color: #cbfe1c; */
+  top: 50%;
+  left: 110%;
+  background-image: linear-gradient(-90deg, transparent, #cbfe1c);
+}
+
+.contact_us .container .contact_us_title .top_p::before {
+  position: absolute;
+  content: "";
+  width: 3rem;
+  height: 0.1rem;
+  /* background-color: #cbfe1c; */
+  top: 50%;
+  right: 110%;
+  background-image: linear-gradient(-90deg, #cbfe1c, transparent);
+}
+
+.contact_us .container .contact_us_title h2 {
+  font-size: 3rem;
+}
+
+.contact_us .container .contact_us_title .bottom_p p {
+  color: #99a1af;
+}
+
+.contact_us {
+  background-color: #0E141F;
+}
+
+.contact_us .container .row .col-12 .info {
+  background-color: #1E2939;
+}
+
+.contact_us .container .row .col-12 .info_1 {
+  background-image: linear-gradient(-90deg, #cbfe1c , #08e073);
+}
+
+.contact_us .container .row .col-12 .info_1 i {
+  color: var(--main-text-color);
+  background-color: #212529 ;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 60px;
+}
+
+.contact_us .container .row .col-12 .info i { 
+  width: 4rem;
+  height: 4rem;
+  border-radius: 60px;
+}
+
+.contact_us .container .row .col-12 form input,
+.contact_us .container .row .col-12 form select,
+.contact_us .container .row .col-12 form textarea {
+  /* border: none; */
+  border: .0625rem solid #4A5565;
+  border-radius: 0.5rem;
+}
+
+.contact_us .container .row .col-12 form input,
+.contact_us .container .row .col-12 form select,
+.contact_us .container .row .col-12 form textarea {
+  background-color: #364153;
+  padding: .75rem 1rem;
+}
+
+.contact_us .container .row .col-12 form input::placeholder,
+.contact_us .container .row .col-12 form textarea::placeholder {
+  color: #9399A2;
+}
+
+.contact_us .container .row .col-12 form textarea {
+  resize: none;
+}
+
+.contact_us .container .row .col-12 form .check {
+  font-size: .875rem;
+}
+
+.contact_us .container .row .col-12 form .btn span {
+  font-size: large;
+  /* padding: 0.5rem 1rem; */
+}
+
+.contact_us .container .row .col-12 form .btn {
+  background-color: var(--main-bg-color);
+  overflow: hidden;
+  position: relative;
+  border: hidden;
+}
+
+.contact_us .container .row .col-12 form .btn:hover {
+  background-color: #a4ce1a;
+}
+
+.contact_us .container .row .col-12 form .btn::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -75%;
+  width: 50%;
+  height: 100%;
+  background-image: linear-gradient(
+    45deg,
+    rgba(255, 255, 255, 0.555),
+    rgba(255, 255, 255, 0.8),
+    rgba(255, 255, 255, 0.555)
+  );
+  transition: all 0.5s ease;
+}
+
+.contact_us .container .row .col-12 form .btn:hover::after {
+  left: 125%;
+}
+
+.contact_us .container .row .col-12 form .bottom {
+  border-top: .0625rem solid #4A5565;
+}
+
+.contact_us .container .row .col-12 form i {
+  font-size: 1rem;
+}
+
+.contact_us .container .row .col-12 form p {
+  font-size: .875rem;
+}
+
+.contact_us .container .row .col-12 .content {
+  background-color: #1E2939;
+}
+
+/* Section End */
+
+/* ============================================================
+============================================================
+============================================================ */
+
+/* Section 7 Footer */
+
+/* Section Start */
+
+
+.footer .container .row ul li a {
+  color: rgb(108 117 125);
+  transition: all 0.2s ease;
+}
+
+.footer .container .row ul li  a:hover {
+  color: var(--primary-color);
+}
+
+.footer .container .copyrights {
+  border-top: .0625rem solid oklch(27.8% .033 256.848);
+}
+
+
+
+
+/* Section End */

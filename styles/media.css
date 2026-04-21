@@ -1,0 +1,68 @@
+@media screen and (min-width: 993px) {
+  /* .navbar ul .contact_us {
+    border-bottom: 1px solid #212529;
+    display: none;
+  } */
+
+/* .navbar .left_top {
+  border-top: none;
+  padding-top: 2rem;
+} */
+
+.hero .container .left h1 {
+  font-size: 3rem;
+}
+
+
+}
+
+/* @media screen and (min-width: 1200px) , (max-width: 1399) {
+  /* ============================================================
+============================================================
+============================================================ */
+
+/* Section 3 Latest Games */
+
+/* Section Start */
+
+.what_we_do .container .row .card {
+  width: 250px;
+  height: 250px;;
+}
+
+.what_we_do .container .row .card_img {
+  width: 250px;
+  height: 250px;
+}
+
+/* @media screen and (min-width: 768px), (max-width: 1200px) {
+  .hero .container .right .image {
+    aspect-ratio: 4 / 3;
+  }
+}
+
+@media screen and (min-width: 1201px) {
+  .hero .container .right .image {
+    aspect-ratio: 16 / 9;
+  }
+} */
+
+/* @media screen and (min-width: 1400) {
+  /* ============================================================
+============================================================
+============================================================ */
+
+/* Section 3 Latest Games */
+
+/* Section Start */
+
+.what_we_do .container .row .card {
+  min-height: 250px;
+  min-width: 250px;
+}
+
+.what_we_do .container .row .card_img {
+  min-height: 250px;
+  min-width: 250px;
+}
+
